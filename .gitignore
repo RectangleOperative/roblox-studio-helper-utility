@@ -1,0 +1,9 @@
+# build
+bin/
+dist/
+
+# deps
+node_modules/
+
+# env
+.env
